@@ -1,11 +1,23 @@
-import './App.css'
+import "./App.css";
+import Banner from "./component/Banner";
+import Blog from "./component/Blog";
+import Header from "./component/Header";
+import Products from "./component/Products";
 
-import React from 'react'
 
-const App = () => {
+function App () {
   return (
-    <div>App</div>
-  )
+    <>
+      <Header />
+      
+      <Banner />
+      
+      <Products />
+      
+      <Blog />
+       
+    </>
+  );
 }
 
-export default App
+export default App;
